@@ -4,38 +4,43 @@
 ---
 strangerrealms:
   prefixes:
-    # "island" est traduit par "Territoire" (claim/territory)
-    island: territoire
-    Island: Territoire
-    an-island: un territoire
-    islands: territoires
-    Islands: Territoires
-  teleporting-to-spawn: "&c Vous étiez en dehors de la bordure. Téléporté au spawn (point d'apparition)."
+    # "claim" est traduit par "parcelle" : un nom féminin, pour s'accorder avec les textes de BentoBox écrits pour "île"
+    island: parcelle
+    Island: Parcelle
+    an-island: une parcelle
+    islands: parcelles
+    Islands: Parcelles
+  teleporting-to-spawn: "&c Tu étais en dehors de la bordure. Tu as été téléporté au spawn."
   errors:
-    not-in-world: "&c Vous devez être dans le monde pour revendiquer un territoire"
+    not-in-world: "&c Tu dois être dans le monde pour revendiquer une parcelle."
     already-claimed: "&c Cet emplacement est déjà revendiqué !"
-    overlap: "&c Vous ne pouvez pas faire de revendication ici car cela chevaucherait un autre territoire en [xyz]."
-    too-close-to-spawn: "&c Vous êtes trop proche du spawn pour faire une revendication. Éloignez-vous."
-    no-fit-inside: "&c Ce territoire ne peut pas rentrer complètement à l'intérieur de la limite."
+    must-be-in: "&c Tu dois être dans ta parcelle pour faire ça."
+    overlap: "&c Tu ne peux pas revendiquer une parcelle ici : elle chevaucherait une autre parcelle en [xyz]."
+    too-close-to-spawn: "&c Tu es trop près du spawn pour revendiquer une parcelle. Éloigne-toi."
+    no-fit-inside: "&c Cette parcelle ne tient pas entièrement dans la bordure."
   nether:
-    refresh: "&a Kaboum ! Le Nether a été recréé ! Votre boussole déformée s'effrite dans votre main !"
+    welcome: "&c Bienvenue dans le Monde à l'envers ! Prends garde !"
+    refresh: "&a Kaboum ! Le Nether a été recréé ! Ta boussole distordue tombe en poussière dans ta main !"
   claim:
-    team-increase-owner: "&a Votre territoire s'est agrandi grâce à un nouveau membre !"
-    team-decrease-owner: "&b Votre territoire est plus petit car un membre de l'équipe est parti."
-    team-increase: "&a Ce territoire s'est agrandi grâce à un nouveau membre !"
-    team-decrease: "&b Ce territoire est plus petit car un membre de l'équipe est parti."
-    team-no-change: "&d La taille du territoire n'a pas pu être étendue ! Ça doit être bondé par là !"
+    team-increase-owner: "&a Ta parcelle s'est agrandie grâce à un nouveau membre !"
+    team-decrease-owner: "&b Ta parcelle est plus petite car un membre de l'équipe est parti."
+    team-increase: "&a Cette parcelle s'est agrandie grâce à un nouveau membre !"
+    team-decrease: "&b Cette parcelle est plus petite car un membre de l'équipe est parti."
+    team-no-change: "&d Impossible d'agrandir la parcelle ! Ça doit être bondé par là !"
   commands:
     admin:
         worldborder:
-            description: changer les paramètres de la bordure du monde
+            description: change les paramètres de la bordure du monde
             parameters: '[on][off][set][auto][info]'
             info: "&a La bordure du monde a un rayon de [number] blocs."
             set-size:
-                needs-value: "&c Set a besoin d'une valeur entière pour la taille de la bordure du monde"          
+                needs-value: "&c set a besoin d'un nombre entier pour la taille de la bordure du monde"          
     claim:
-        description: "Tente de revendiquer un territoire"
+        description: "Tente de revendiquer une parcelle"
+    unclaim:
+        description: "Supprime une parcelle"
+        success: "&a Ta parcelle a bien été supprimée"
     island:
       create:
-        creating-island: "&a Tentative de revendication en cours..."
-        cannot-create-island: "&c Le territoire n'a pas pu être créé."
+        creating-island: "&a Revendication en cours..."
+        cannot-create-island: "&c La parcelle n'a pas pu être créée."
