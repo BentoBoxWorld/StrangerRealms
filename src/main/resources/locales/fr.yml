@@ -10,6 +10,12 @@ strangerrealms:
     an-island: une parcelle
     islands: parcelles
     Islands: Parcelles
+    your-island: ta parcelle
+    Your-island: Ta parcelle
+    the-island: "la parcelle"
+    The-island: "La parcelle"
+    their-island: sa parcelle
+    Their-island: Sa parcelle
   teleporting-to-spawn: "&c Tu étais en dehors de la bordure. Tu as été téléporté au spawn."
   errors:
     not-in-world: "&c Tu dois être dans le monde pour revendiquer une parcelle."
