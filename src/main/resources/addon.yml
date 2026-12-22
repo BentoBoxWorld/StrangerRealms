@@ -1,7 +1,7 @@
 name: StrangerRealms
 main: world.bentobox.stranger.StrangerRealms
 version: ${version}${build.number}
-api-version: 3.9.0
+api-version: 3.14.0
 metrics: true
 icon: "COMPOSTER"
 repository: "BentoBoxWorld/StrangerRealms"
