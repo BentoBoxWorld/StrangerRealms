@@ -1,0 +1,1 @@
+{"name":"bedrock","icon":"PAPER","description":["aquaA bedrock block"],"blocks":[[[0.0,0.0,0.0],{"blockData":"minecraft:bedrock","glowingText":false,"glowingText2":false}]],"xSize":0,"ySize":0,"zSize":0,"bedrock":[0.0,0.0,0.0],"sink":false}
